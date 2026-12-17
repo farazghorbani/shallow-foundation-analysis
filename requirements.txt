@@ -1,0 +1,9 @@
+# Runtime dependencies for Shallow Foundation Bearing Capacity & Settlement Suite
+numpy>=1.26.0
+scipy>=1.11.0
+matplotlib>=3.8.0
+pandas>=2.1.0
+streamlit>=1.35.0
+
+# Optional (for running automated verification suite: pytest -v)
+pytest>=8.0.0

@@ -1,0 +1,26 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Reference, course & copyrighted textbook files
+GEMINI.md
+AFE05,Project1.pdf
+Das_7th_Project1_Extract.pdf
+1398-10-MSc_Thesis_Proposal_Template.docx
+assets/charts/
+
+# Report generator & packaging scripts (consistent with Appendix A & B)
+scripts/build_report_docx.py
+scripts/docx_helpers.py
+scripts/package_submission.py
+
+# Drafts, audit outputs, student-identified reports & submission archives
+_audit_pages/
+_tmp_*.docx
+*_audit.pdf
+docs/*.docx
+docs/*.pdf
+*.zip
+*.rar
