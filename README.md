@@ -2,7 +2,7 @@
 
 Production-grade Python engineering software implementing classical analytical and semi-empirical shallow foundation bearing capacity and settlement methods strictly from **Braja M. Das, *Principles of Foundation Engineering*, SI 7th Edition**.
 
-- **Repository:** https://github.com/farazghorbani/shallow-foundation-analysis *(kept **Private** until after course grading per Note 16)*
+- **Repository:** https://github.com/farazghorbani/shallow-foundation-analysis 
 
 ## Scope (Student ID Ending in `7` + All 3 Bonuses)
 - **Module A (General Bearing Capacity):** Terzaghi (1943), Meyerhof (1963), Hansen (1970), Das General BC (Sec. 3.6); Strip, Rectangular, Square, Circular; $c'\text{--}\phi'$, $\phi=0$, $c'=0$; General/Local shear; Groundwater Table Cases I, II, III.
